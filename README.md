@@ -12,9 +12,10 @@
   <p>
     <a href="#-inicio-rápido">Inicio rápido</a> ·
     <a href="#-características">Características</a> ·
-    <a href="#-arquitectura">Arquitectura</a> ·
+    <a href="#️-arquitectura">Arquitectura</a> ·
     <a href="#-pruebas">Pruebas</a> ·
-    <a href="#-lo-que-todavía-no-existe">Limitaciones</a>
+    <a href="#-lo-que-todavía-no-existe">Limitaciones</a> ·
+    <a href="#-contribuir">Contribuir</a>
   </p>
 </div>
 
@@ -31,7 +32,7 @@ Captura real del juego con el modo IA activo (la ventana muestra los efectos de 
   <img src="docs/screenshots/modo-ia.png" width="360" alt="TetrisIA con el modo IA jugando: tablero, puntuación, siguiente pieza y botones de control" />
 </div>
 
-## 📱 Capturas
+### 📱 Más capturas
 
 Capturas reales de la aplicación en ejecución, tomadas en una pantalla virtual de Linux (Xvfb). El marco de la ventana y las fuentes pueden variar en Windows o macOS.
 
@@ -168,6 +169,11 @@ java -jar junit-platform-console-standalone.jar execute -cp "build/main:build/te
 En Windows usa `;` en lugar de `:` como separador de classpath.
 
 </details>
+
+## 🔒 Seguridad
+
+- Juego de escritorio sin cuentas y sin conexión a internet.
+- Los problemas de seguridad se informan según la [política de seguridad](SECURITY.md).
 
 ## 🚧 Lo que todavía no existe
 
