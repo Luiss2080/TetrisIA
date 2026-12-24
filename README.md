@@ -31,6 +31,23 @@ Captura real del juego con el modo IA activo (la ventana muestra los efectos de 
   <img src="docs/screenshots/modo-ia.png" width="360" alt="TetrisIA con el modo IA jugando: tablero, puntuación, siguiente pieza y botones de control" />
 </div>
 
+## 📱 Capturas
+
+Capturas reales de la aplicación en ejecución, tomadas en una pantalla virtual de Linux (Xvfb). El marco de la ventana y las fuentes pueden variar en Windows o macOS.
+
+<table>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/modo-manual.png" width="400" alt="Partida manual con varias piezas colocadas y la siguiente pieza a la derecha" /><br /><sub>Modo manual con el teclado</sub></td>
+    <td align="center" valign="top"><img src="docs/screenshots/linea-completada.png" width="400" alt="Fila blanca parpadeando y textos SINGLE! +100 con 1300 puntos" /><br /><sub>Modo IA: parpadeo de la línea completada y texto flotante</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/modo-ia-2900.png" width="400" alt="Modo IA con 2900 puntos y 29 líneas" /><br /><sub>Modo IA tras 29 líneas (2900 puntos)</sub></td>
+    <td align="center" valign="top"><img src="docs/screenshots/game-over.png" width="400" alt="Tablero lleno y diálogo Game Over con la puntuación final y la pregunta de jugar otra vez" /><br /><sub>Fin de la partida, con opción de jugar otra vez</sub></td>
+  </tr>
+</table>
+
+> Comprobado al ejecutar la app: la tecla **P** pausa y reanuda la partida; con la IA activa no hace nada.
+
 ## ✨ Características
 
 | Característica | Detalle |
