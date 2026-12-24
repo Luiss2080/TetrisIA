@@ -346,7 +346,19 @@ public class VentanaPrincipal extends JFrame implements KeyListener {
     // Implementación de KeyListener
     @Override
     public void keyPressed(KeyEvent e) {
-        if (!juegoIniciado || juegoEnPausa || modoIA) return;
+        if (!juegoIniciado || modoIA) return;
+
+        // P se atiende antes de comprobar la pausa: si no, nunca reanudaría
+        if (e.getKeyCode() == KeyEvent.VK_P) {
+            if (!juegoEnPausa) {
+                pausarJuego();
+            } else if (!tablero.isJuegoTerminado()) {
+                iniciarJuego();
+            }
+            return;
+        }
+
+        if (juegoEnPausa) return;
 
         int puntuacionAntes = tablero.getPuntuacion();
         boolean piezaFijada = false;
@@ -367,13 +379,6 @@ public class VentanaPrincipal extends JFrame implements KeyListener {
             case KeyEvent.VK_SPACE:
                 tablero.caerPiezaCompleta();
                 piezaFijada = true; // caerPiezaCompleta() siempre fija la pieza
-                break;
-            case KeyEvent.VK_P:
-                if (juegoEnPausa) {
-                    iniciarJuego();
-                } else {
-                    pausarJuego();
-                }
                 break;
         }
 
